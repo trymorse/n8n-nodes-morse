@@ -9,7 +9,7 @@ export class Morse implements INodeType {
 		version: 1,
 		subtitle: '={{$parameter["operation"] + ": " + $parameter["resource"]}}',
 		description:
-			'Send messages to open-weight models on Morse, private inference you can verify',
+			'Send messages to Morse: private, unrestricted, and open-source inference, uncensored builds included',
 		defaults: {
 			name: 'Morse',
 		},

@@ -1,7 +1,7 @@
 {
 	"name": "n8n-nodes-morse",
-	"version": "0.1.0",
-	"description": "Morse chat models for n8n: private, OpenAI-compatible inference you can verify",
+	"version": "0.1.1",
+	"description": "Morse chat models for n8n. Private, unrestricted, and open-source inference: open-weight models, uncensored builds included, on an OpenAI-compatible API.",
 	"license": "MIT",
 	"homepage": "https://github.com/trymorse/n8n-nodes-morse#readme",
 	"keywords": [

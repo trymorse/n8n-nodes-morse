@@ -16,7 +16,7 @@ export class LmChatMorse implements INodeType {
 		group: ['transform'],
 		version: [1],
 		subtitle: '={{$parameter["model"]}}',
-		description: 'Use open-weight chat models on Morse, private inference you can verify',
+		description: 'Morse chat models: private, unrestricted, and open-source inference, uncensored builds included',
 		defaults: {
 			name: 'Morse Chat Model',
 		},
